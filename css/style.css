@@ -1,0 +1,51 @@
+body{
+    background-image: url('../img/sky.jpeg');
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.backgroundcenter{ background-position: center; background-size: cover; }
+
+.terre{
+    background-image: url('../img/earth.jpg');
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 20px rgb(0, 174, 255);
+    animation: earth 5s infinite linear;
+}
+
+.moon{
+    background-image: url('../img/moon.png');
+    width: 85px;
+    height: 85px;
+    background-size: 150%;
+    border-radius: 50%;
+    animation: moon 10s infinite linear;
+    box-shadow: 0px 0px 20px rgb(255, 255, 255);
+}
+
+@keyframes moon{
+  0%{
+    transform:rotate(0deg)
+              translate(-300px)
+              rotate(0deg); 
+  }
+  100%{
+    transform:rotate(360deg)
+              translate(-300px)
+              rotate(-360deg);
+  } 
+}
+
+@keyframes earth{
+  0%{ background-position-x: left; }
+  50%{ background-position-x: right; }
+  100%{ background-position-x: left; }
+}
+
+.flexcenter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
